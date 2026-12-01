@@ -1,21 +1,21 @@
 {
   "snapshot": {
     "ticker": "HOOD",
-    "researched_at": "2026-11-24T21:27:06+00:00",
+    "researched_at": "2026-12-01T00:15:55+00:00",
     "name": "Robinhood Markets, Inc.",
     "industry": "Financial Services",
-    "market_cap": 60666.097033,
+    "market_cap": 62413.04587510616,
     "metrics": {
-      "P/E": 30.58,
+      "P/E": 31.46,
       "net margin %": 39.04,
       "rev growth %": 20.88,
       "ROE %": 20.92,
       "current ratio": 1.24
     },
     "news": [
-      "What Just Happened To Coinbase Stock?",
-      "What Is Behind The Move In Interactive Brokers Stock?",
-      "Robinhood Is Worth Less Than Kalshi\u2019s Reported $65 Billion Raise. Josh Brown Says \u201cNo Way in Real Life\u201d"
+      "Robinhood targets January launch for weekend stock trading, WSJ reports",
+      "Robinhood Markets vs. Upstart: Which Financial Stock Is a Better Buy for 2027?",
+      "Nasdaq and NYSE Arca Are Set to Launch 23-Hour Stock Trading on Dec. 6"
     ],
     "analyst_upgrade": true,
     "earnings_beat": false

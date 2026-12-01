@@ -1,10 +1,10 @@
 {
   "snapshot": {
     "ticker": "F",
-    "researched_at": "2026-11-24T21:26:54+00:00",
+    "researched_at": "2026-12-01T00:15:45+00:00",
     "name": "Ford Motor Co",
     "industry": "Automobiles",
-    "market_cap": 46680.71168395107,
+    "market_cap": 49156.507792403085,
     "metrics": {
       "net margin %": -4.17,
       "rev growth %": -1.38,
@@ -12,9 +12,9 @@
       "current ratio": 1.08
     },
     "news": [
-      "Ford to acquire minority stake in satellite maker Revolution Space",
-      "GM, Ford in Pentagon Talks to Build Military Drones",
-      "Red Cat Sinks 9%, Unusual Machines Slides 7%, Ondas Drops 4%: Is the Pentagon\u2019s Reported Push to Bring In General Motors and Ford a Threat to Drone Stocks?"
+      "Bullish Crossover Suggests Ford Stock Has More Room to Run",
+      "S&P 500 Most Active Stocks: Nov. 30, 2026",
+      "What Does Ford Motor (F) Recall Of 223,472 F 150 Trucks Mean?"
     ],
     "analyst_upgrade": false,
     "earnings_beat": false

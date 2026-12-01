@@ -1,10 +1,10 @@
 {
   "snapshot": {
     "ticker": "HMC",
-    "researched_at": "2026-11-24T21:27:04+00:00",
+    "researched_at": "2026-12-01T00:15:52+00:00",
     "name": "Honda Motor Co Ltd",
     "industry": "Automobiles",
-    "market_cap": 6759415.703491,
+    "market_cap": 6913171.488281,
     "metrics": {
       "net margin %": -0.94,
       "rev growth %": 7.79,
@@ -12,9 +12,9 @@
       "current ratio": 1.32
     },
     "news": [
-      "Honda, Toyota recall over a million vehicles over airbag, camshaft risks",
-      "Honda unveils its new Avancier hybrid SUV",
-      "Market Chatter: Ford, Honda, Stellantis, Volkswagen Challenge New Jersey Warranty Repair Law"
+      "Honda\u2019s global output drops 2% in October",
+      "Should You Buy, Hold or Sell Li Auto Stock Post Q3 Earnings?",
+      "Honda Motor (TSE:7267) Recalls 810,592 US Vehicles And Unveils Avancier Hybrid SUV"
     ],
     "analyst_upgrade": false,
     "earnings_beat": false

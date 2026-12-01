@@ -1,26 +1,27 @@
 {
   "snapshot": {
     "ticker": "GOOGL",
-    "researched_at": "2026-11-24T21:26:59+00:00",
+    "researched_at": "2026-12-01T00:15:48+00:00",
     "name": "Alphabet Inc.",
     "industry": "Media",
-    "market_cap": 3468137.4000000004,
+    "market_cap": 3628697.0400000005,
     "metrics": {
-      "P/E": 14.78,
+      "P/E": 15.2,
       "net margin %": 50.03,
       "rev growth %": 22.21,
       "ROE %": 42.62,
       "current ratio": 2.79
     },
     "news": [
-      "Intuit vs. Palo Alto Networks: Which Technology Stock Is a Better Buy for 2027?",
-      "Billionaire David Abrams\u2019 Top 5 Stock Picks for 2027",
-      "Bloom Energy Revenue Jumped 138%. Its Next Growth Phase Could Be Even Bigger"
+      "Why Moving Fast is the Secret",
+      "OpenAI and Anthropic hit the brakes: Is AI moving too fast?",
+      "Is oversupply contributing to rising GPU prices, falling token costs?"
     ],
     "analyst_upgrade": false,
     "earnings_beat": false
   },
   "flags": [
+    "thesis stale (review due 2026-11-25)",
     "analyst trend not upgrading vs buy-rated thesis",
     "recent earnings did not beat, despite high H-0"
   ]

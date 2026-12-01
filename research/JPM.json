@@ -1,20 +1,20 @@
 {
   "snapshot": {
     "ticker": "JPM",
-    "researched_at": "2026-11-24T21:27:08+00:00",
+    "researched_at": "2026-12-01T00:15:57+00:00",
     "name": "JPMorgan Chase & Co.",
     "industry": "Banking",
-    "market_cap": 840925.3517220002,
+    "market_cap": 855929.5136992286,
     "metrics": {
-      "P/E": 12.8,
+      "P/E": 13.06,
       "net margin %": 33.26,
       "rev growth %": 108.98,
       "ROE %": 17.91
     },
     "news": [
-      "$75,000 in These 5 Dividend Stocks Could Pay More Than $1,700 a Year Across 5 Sectors",
-      "Why Pump Prices Are Likely to Stay High in 2027\u2014Even if Oil Gets Cheaper",
-      "Bitcoin now counts as collateral: From the CFTC to the ECB"
+      "Strategy Dropped 39% in November. Can MSTR Stock Get Back to $200 in 2027?",
+      "JPMorgan Names ASML Its Top European Chip Stock",
+      "JPMorgan Chase (JPM) Joins $400 Million Municipal Bond Rate Rigging Settlement"
     ],
     "analyst_upgrade": false,
     "earnings_beat": false

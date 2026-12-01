@@ -1,21 +1,21 @@
 {
   "snapshot": {
     "ticker": "FCX",
-    "researched_at": "2026-11-24T21:26:57+00:00",
+    "researched_at": "2026-12-01T00:15:47+00:00",
     "name": "Freeport-McMoRan Inc",
     "industry": "Metals & Mining",
-    "market_cap": 66717.34972593101,
+    "market_cap": 72765.60699911404,
     "metrics": {
-      "P/E": 24.28,
-      "net margin %": 11.38,
-      "rev growth %": 0.19,
-      "ROE %": 15.26,
+      "P/E": 21.04,
+      "net margin %": 13.03,
+      "rev growth %": 1.69,
+      "ROE %": 17.33,
       "current ratio": 2.02
     },
     "news": [
-      "PT Freeport Indonesia Announces Redemption of 4.763% Senior Notes Due 2027",
-      "Bernstein backs these 2 metals and mining stocks amid market volatility",
-      "PT Freeport Indonesia Completes Sale of U.S.$750.0 Million of Senior Notes"
+      "Can Teck Resources Stock Bounce Off The Current Support?",
+      "Copper Is Headed for Its Worst Month Since 2022, and Freeport-McMoRan Stock Is Getting Crushed",
+      "ETFs Are Net Sellers of Freeport-McMoRan (FCX) on Nov. 25"
     ],
     "analyst_upgrade": false,
     "earnings_beat": false
