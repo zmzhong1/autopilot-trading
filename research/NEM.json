@@ -1,21 +1,21 @@
 {
   "snapshot": {
     "ticker": "NEM",
-    "researched_at": "2026-11-25T20:34:40+00:00",
+    "researched_at": "2026-12-02T09:17:58+00:00",
     "name": "Newmont Corporation",
     "industry": "Metals & Mining",
-    "market_cap": 99378.05171721657,
+    "market_cap": 110227.22413176877,
     "metrics": {
-      "P/E": 11.25,
+      "P/E": 11.93,
       "net margin %": 34.73,
       "rev growth %": 23.73,
       "ROE %": 26.45,
       "current ratio": 2.45
     },
     "news": [
-      "Gold and silver miners most exposed at 15-month lows, and who has a cushion",
-      "K2 Gold Drills 36.58m of 2.40 g/t Au Including 16.77m of 4.11 g/t Au at the Newmont Zone",
-      "How Much Can Newmont Stock Make You From Here?"
+      "What Could Lift Newmont Stock From Here?",
+      "These 5 S&P 500 Stocks Have a History of December Gains",
+      "Goldstorm Metals Intersects High-Grade Gold, Silver and Copper in the Final Four Holes at the Crown Property, on Trend with KSM and Treaty Creek Deposits in British Columbia's Golden Triangle"
     ],
     "analyst_upgrade": false,
     "earnings_beat": false

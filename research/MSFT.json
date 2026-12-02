@@ -1,21 +1,21 @@
 {
   "snapshot": {
     "ticker": "MSFT",
-    "researched_at": "2026-11-25T20:34:36+00:00",
+    "researched_at": "2026-12-02T09:17:54+00:00",
     "name": "Microsoft Corporation",
     "industry": "Technology",
-    "market_cap": 3565427.328688483,
+    "market_cap": 3530858.4474326572,
     "metrics": {
-      "P/E": 25.83,
+      "P/E": 25.37,
       "net margin %": 41.17,
       "rev growth %": 17.91,
       "ROE %": 33.21,
       "current ratio": 1.22
     },
     "news": [
-      "Lee Ainslie\u2019s Maverick Capital Held $844 Million in Nvidia, Its Largest Position at 6.8% of Its Stocks",
-      "Amdocs (DOX) Stock Is Up 4.6% Today Without Company News",
-      "Will Funding Gap Change IREN Stock Narrative"
+      "LMT Stock In Focus: Lockheed Martin CEO Says US Defense Needs A Tech Makeover, And Nvidia Is Already In The Picture",
+      "European AI stocks: Here are the 10 biggest winners since ChatGPT's launch",
+      "VLAI Robotics Future Power Completes Three Consecutive Financing Rounds; Mass Production of Physical AI Manipulation Foundation Lands, Covering Over 70% of Industry Clients"
     ],
     "analyst_upgrade": false,
     "earnings_beat": false

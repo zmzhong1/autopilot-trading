@@ -1,21 +1,21 @@
 {
   "snapshot": {
     "ticker": "MU",
-    "researched_at": "2026-11-25T20:34:38+00:00",
+    "researched_at": "2026-12-02T09:17:56+00:00",
     "name": "Micron Technology, Inc.",
     "industry": "Semiconductors",
-    "market_cap": 636436.8520250355,
+    "market_cap": 937105.9641623709,
     "metrics": {
-      "P/E": 7.49,
+      "P/E": 10.63,
       "net margin %": 63.8,
       "rev growth %": 256.33,
       "ROE %": 91.77,
       "current ratio": 3.31
     },
     "news": [
-      "David Tepper Sold All of His AMD Stock. His Biggest Position Is Micron.",
-      "Tech stock sell-off deepens as AI fears outweigh Huang\u2019s Nvidia return",
-      "Why a Single Data-Center Delay Keeps Dogging This Tech Stock"
+      "MU, SNDK, SKHY Start December Hot \u2014 Micron Inks Deals Past 2031, Says Even Minimum Prices Can Beat Past Margin Highs",
+      "Micron (MU) Stock Gets Fair Value Trim As Analysts Split On AI Memory Demand",
+      "Nvidia Says Micron Will Put Over $250 Billion Into U.S. Memory Manufacturing. That Competes With Its Buyback"
     ],
     "analyst_upgrade": false,
     "earnings_beat": false

@@ -1,24 +1,26 @@
 {
   "snapshot": {
     "ticker": "META",
-    "researched_at": "2026-11-25T20:34:29+00:00",
+    "researched_at": "2026-12-02T09:17:48+00:00",
     "name": "Meta Platforms, Inc.",
     "industry": "Media",
-    "market_cap": 1476374.6771158187,
+    "market_cap": 1656367.4391363394,
     "metrics": {
-      "P/E": 20.04,
+      "P/E": 21.52,
       "net margin %": 31.15,
       "rev growth %": 27.53,
       "ROE %": 30.27,
       "current ratio": 1.9
     },
     "news": [
-      "Nvidia is cheap on paper, so why won't the market buy it?",
-      "Meta Says Muse \u201cRaises Conversions for Advertisers.\u201d It Already Places 51% of AI Agent Orders",
-      "Meta\u2019s AI shopping push could lift Instagram ad revenue, Jefferies says"
+      "Qualcomm Holds 2027 Forecast as Data Center Demand Outpaces Supply",
+      "Omnichat and ECCO Explore the Next Era of AI-Powered Conversational Commerce",
+      "J.P. Morgan\u2019s AI Playbook for 2027: 5 Stocks to Watch and Why"
     ],
     "analyst_upgrade": false,
     "earnings_beat": false
   },
-  "flags": []
+  "flags": [
+    "thesis stale (review due 2026-11-25)"
+  ]
 }

@@ -1,25 +1,23 @@
 {
   "snapshot": {
     "ticker": "NET",
-    "researched_at": "2026-11-25T20:34:42+00:00",
+    "researched_at": "2026-12-02T09:18:00+00:00",
     "name": "Cloudflare, Inc.",
     "industry": "Technology",
-    "market_cap": 95672.21139225247,
+    "market_cap": 118342.32749281086,
     "metrics": {
-      "net margin %": -8.21,
-      "rev growth %": 33.53,
-      "ROE %": -13.86,
-      "current ratio": 1.82
+      "net margin %": -8.75,
+      "rev growth %": 35.73,
+      "ROE %": -15.75,
+      "current ratio": 3.8
     },
     "news": [
-      "Cloudflare (NET) Could Be 72% Overvalued As Digital Identity Buzz Builds",
-      "Baron Technology ETF Q3 2026 Portfolio Activity",
-      "Dropbox (DBX) Stock Is Up 5.8% Today Without Company News"
+      "Why Quantum Stocks Aren\u2019t Sweating Anthropic\u2019s Encryption Breakthrough",
+      "What Moved Cloudflare Stock?",
+      "Investors Heavily Search Cloudflare, Inc. (NET): Here is What You Need to Know"
     ],
-    "analyst_upgrade": false,
+    "analyst_upgrade": true,
     "earnings_beat": false
   },
-  "flags": [
-    "analyst trend not upgrading vs buy-rated thesis"
-  ]
+  "flags": []
 }

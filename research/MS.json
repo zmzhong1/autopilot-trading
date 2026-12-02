@@ -1,21 +1,21 @@
 {
   "snapshot": {
     "ticker": "MS",
-    "researched_at": "2026-11-25T20:34:34+00:00",
+    "researched_at": "2026-12-02T09:17:52+00:00",
     "name": "Morgan Stanley",
     "industry": "Financial Services",
-    "market_cap": 254823.02436723697,
+    "market_cap": 273251.3289307973,
     "metrics": {
-      "P/E": 12.46,
+      "P/E": 13.42,
       "net margin %": 15.63,
       "rev growth %": 12.03,
       "ROE %": 17.81,
       "current ratio": 0.32
     },
     "news": [
-      "Starbucks explores sale in Japan, its fourth-largest market",
-      "Ambarella sinks as memory shortages hit chip orders",
-      "Morgan Stanley Cut Its MercadoLibre Target. It Still Sees 66% Upside"
+      "Morgan Stanley Stock And 2 Big US Banks Facing A New Stress Test",
+      "Morgan Stanley\u2019s 5 Best Data Center and Memory Stocks To Buy for 2027",
+      "Is Carrier Global Corporation Among the Morgan Stanley\u2019s Best Data Center and Memory Stocks To Buy for 2027?"
     ],
     "analyst_upgrade": false,
     "earnings_beat": false

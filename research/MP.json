@@ -1,22 +1,22 @@
 {
   "snapshot": {
     "ticker": "MP",
-    "researched_at": "2026-11-25T20:34:32+00:00",
+    "researched_at": "2026-12-02T09:17:50+00:00",
     "name": "MP Materials Corp.",
     "industry": "Metals & Mining",
-    "market_cap": 6029.022884126985,
+    "market_cap": 6993.452538306677,
     "metrics": {
-      "net margin %": -15.21,
-      "rev growth %": 64.66,
-      "ROE %": -2.55,
-      "current ratio": 9.51
+      "net margin %": -8.03,
+      "rev growth %": 111.72,
+      "ROE %": -1.66,
+      "current ratio": 6.75
     },
     "news": [
-      "TMC (TMC) Stock Is Up 14.3% Today Without Company News",
-      "Critical Metals (CRML) Stock Is Down 16.7% Today Amid Market Selloff",
-      "USA Rare Earth Drops 6% as China Extends Mineral Export Pause and New U.S. Tariffs Loom; Critical Metals Declines 5%, MP Materials Falls 3%"
+      "Nvidia\u2019s Trump Bump May Be Fleeting, Judging by the Administration\u2019s Past Picks",
+      "MP Materials and USA Rare Earth Climb 6% as Thailand\u2019s Planned Mining Chemical Ban Keeps Non-China Supply in Focus; United States Antimony Surges 12%",
+      "Who Is Paying For MP Materials' Cash Burn?"
     ],
-    "analyst_upgrade": false,
+    "analyst_upgrade": true,
     "earnings_beat": false
   },
   "flags": []
