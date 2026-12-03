@@ -1,21 +1,21 @@
 {
   "snapshot": {
     "ticker": "PLTR",
-    "researched_at": "2026-11-26T20:25:30+00:00",
+    "researched_at": "2026-12-03T13:41:39+00:00",
     "name": "Palantir Technologies Inc.",
     "industry": "Technology",
-    "market_cap": 394169.64903778664,
+    "market_cap": 442961.99521223985,
     "metrics": {
-      "P/E": 107.48,
+      "P/E": 120.73,
       "net margin %": 50.34,
       "rev growth %": 87.06,
       "ROE %": 39.84,
       "current ratio": 7.1
     },
     "news": [
-      "Palantir Stocks Rise 1.5% After Peter Thiel Discloses a $122 Million Share Purchase",
-      "Palantir Closed 212 Deals Worth at Least $1 Million. Here\u2019s What That Means for Its Growth",
-      "Michael Burry exits Nasdaq-100 short"
+      "Cathie Wood\u2019s ARK Invest Sells Fintech Stock That Is Up 21% This Quarter, Trims NVDA, CRWD, PLTR Stakes",
+      "Datadog vs. Palantir Technologies: Which Tech Stock Is a Better Buy for 2027?",
+      "Palantir Technologies (PLTR) Wins Fresh Analyst Backing, Is The Stock Fully Valued?"
     ],
     "analyst_upgrade": true,
     "earnings_beat": false

@@ -1,21 +1,21 @@
 {
   "snapshot": {
     "ticker": "NVDA",
-    "researched_at": "2026-11-26T20:25:24+00:00",
+    "researched_at": "2026-12-03T13:41:34+00:00",
     "name": "NVIDIA Corporation",
     "industry": "Semiconductors",
-    "market_cap": 3598130.113071353,
+    "market_cap": 3656451.9572662273,
     "metrics": {
-      "P/E": 16.55,
+      "P/E": 16.69,
       "net margin %": 62.53,
       "rev growth %": 93.33,
       "ROE %": 106.67,
       "current ratio": 4.08
     },
     "news": [
-      "Anthropic Stock Is Now Trading as ANT. Should You Buy Today or Wait?",
-      "I'd Buy Anthropic Stock Early \u2014 but Only If I Liked the Answers to These 3 Questions",
-      "Caterpillar's $78 Billion Backlog, Explained"
+      "Tencent Stocks Slip 1.43% as It Weighs Moving Half Its Nvidia Budget Home",
+      "Why Wealthy Investors Own 500 Individual Stocks Instead of an S&P 500 Fund: The Losers Erase the Tax Bill on the Winners",
+      "Will The New Permitting Bill Cut Your Power Bill?"
     ],
     "analyst_upgrade": false,
     "earnings_beat": true

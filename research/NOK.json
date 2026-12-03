@@ -1,24 +1,26 @@
 {
   "snapshot": {
     "ticker": "NOK",
-    "researched_at": "2026-11-26T20:25:22+00:00",
+    "researched_at": "2026-12-03T13:41:32+00:00",
     "name": "Nokia Oyj",
     "industry": "Communications",
-    "market_cap": 37699.829628,
+    "market_cap": 42238.293497,
     "metrics": {
-      "P/E": 48.4,
+      "P/E": 54.22,
       "net margin %": 3.78,
       "rev growth %": 4.82,
       "ROE %": 3.68,
       "current ratio": 1.46
     },
     "news": [
-      "Nokia: AI Growth Is Accelerating While The Valuation Becomes Attractive (Rating Upgrade)",
-      "European Equities Traded in the US as American Depositary Receipts Fall Sharply in Wednesday Trading",
-      "Software-Defined Networking and Network Function Virtualization Market Report 2026 | Secure $172.49B as Cisco, Microsoft, Huawei, HPE and Nokia Drive Cloud Automation by 2030"
+      "European Equities Traded in the US as American Depositary Receipts Rise Sharply in Wednesday Trading",
+      "Is Inseego Stock Near $4 Cheap For A Reason?",
+      "Bell and Nokia bring AI-powered network technology to Bell's commercial 5G network"
     ],
-    "analyst_upgrade": true,
+    "analyst_upgrade": false,
     "earnings_beat": false
   },
-  "flags": []
+  "flags": [
+    "analyst trend not upgrading vs buy-rated thesis"
+  ]
 }
