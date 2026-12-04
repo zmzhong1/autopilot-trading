@@ -1,21 +1,21 @@
 {
   "snapshot": {
     "ticker": "TSLA",
-    "researched_at": "2026-11-27T20:10:06+00:00",
+    "researched_at": "2026-12-04T19:50:38+00:00",
     "name": "Tesla Inc",
     "industry": "Automobiles",
-    "market_cap": 1501178.4062791863,
+    "market_cap": 1678973.4976578332,
     "metrics": {
-      "P/E": 444.31,
+      "P/E": 521.21,
       "net margin %": 3.11,
       "rev growth %": 8.3,
       "ROE %": 3.76,
       "current ratio": 1.74
     },
     "news": [
-      "Stock Market Today: Dow, Nasdaq Pop In Post-Holiday Trade; Nvidia Falls, Sandisk Vaults Higher (Live Coverage)",
-      "Sector Update: Consumer Stocks Advance Friday Afternoon",
-      "Tesla Rallies 5% Amid SpaceX Merger Speculation; Rivian and SpaceX Rise 3%: Is Tesla\u2019s 439x P/E a Warning Sign?"
+      "Tesla Has \u201c1.7 Million Paid FSD Customers,\u201d Musk Says. That\u2019s a Problem for Mobileye",
+      "Musk Says Tesla\u2019s AI5 Chip \u201cHopefully Reaches Volume Production in Q2 Next Year.\u201d Optimus Gets It First",
+      "Musk Says Tesla\u2019s FSD Is \u201c7 Times Safer\u201d Than Human Drivers. That\u2019s a Long-Term Risk for Progressive and Allstate"
     ],
     "analyst_upgrade": true,
     "earnings_beat": false

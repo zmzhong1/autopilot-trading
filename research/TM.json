@@ -1,10 +1,10 @@
 {
   "snapshot": {
     "ticker": "TM",
-    "researched_at": "2026-11-27T20:10:01+00:00",
+    "researched_at": "2026-12-04T19:50:33+00:00",
     "name": "Toyota Motor Corp",
     "industry": "Automobiles",
-    "market_cap": 40333286.550781,
+    "market_cap": 40368812.052734,
     "metrics": {
       "P/E": 9.36,
       "net margin %": 8.13,
@@ -13,14 +13,12 @@
       "current ratio": 1.19
     },
     "news": [
-      "Toyota Motor Corporation Reports Unaudited Condensed Consolidated Financial Statements for the First Half Ended September 30, 2026",
-      "Honda Motor (TSE:7267) Recalls 810,592 US Vehicles And Unveils Avancier Hybrid SUV",
-      "Six Japanese automakers plan over Bt134bn investment in Thailand by 2030"
+      "Tesla's UK Car Registrations Surge 37.5% While Ford Declines 33.6% in November",
+      "1 Major Milestone Could Change Everything for Joby Aviation",
+      "Toyota Celebrates the Moments That Matter This Holiday Season"
     ],
-    "analyst_upgrade": false,
+    "analyst_upgrade": true,
     "earnings_beat": false
   },
-  "flags": [
-    "analyst trend not upgrading vs buy-rated thesis"
-  ]
+  "flags": []
 }

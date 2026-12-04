@@ -1,26 +1,24 @@
 {
   "snapshot": {
     "ticker": "TCEHY",
-    "researched_at": "2026-11-27T20:09:58+00:00",
+    "researched_at": "2026-12-04T19:50:31+00:00",
     "name": "Tencent Holdings Ltd",
     "industry": "Media",
-    "market_cap": 3039941.984266,
+    "market_cap": 3108417.319336,
     "metrics": {
-      "P/E": 10.95,
+      "P/E": 11.19,
       "net margin %": 29.39,
       "rev growth %": 10.02,
       "ROE %": 20.52,
       "current ratio": 1.29
     },
     "news": [
-      "'Nvidia Blackwell Chips Turn Up at China Site Tied to Alice Huang' - Bloomberg Exclusive",
-      "Tencent Cloud and Maxim's Partner to Advance the \"One Maxim's\" Vision Through Cloud, Data and AI",
-      "U.S. AI chip curbs stall billions in Asia data center deals, Bloomberg reports"
+      "Can China Reverse-Engineer Nvidia Chips? This Analyst Says Software Is the \u2018Toughest Part\u2019",
+      "Flyme AIOS Integrates Three Leading AI Agents into Flyme AI Assistant in Major Over the Air Update",
+      "Alibaba Stocks Edge Lower as It Shifts Nvidia Budget to T-Head Chips"
     ],
-    "analyst_upgrade": false,
+    "analyst_upgrade": true,
     "earnings_beat": false
   },
-  "flags": [
-    "analyst trend not upgrading vs buy-rated thesis"
-  ]
+  "flags": []
 }

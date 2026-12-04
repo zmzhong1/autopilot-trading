@@ -1,10 +1,10 @@
 {
   "snapshot": {
     "ticker": "SNOW",
-    "researched_at": "2026-11-27T20:09:52+00:00",
+    "researched_at": "2026-12-04T19:50:24+00:00",
     "name": "Snowflake Inc.",
     "industry": "Technology",
-    "market_cap": 94451.613163,
+    "market_cap": 100057.60453782202,
     "metrics": {
       "net margin %": -20.07,
       "rev growth %": 32.04,
@@ -12,12 +12,14 @@
       "current ratio": 0.94
     },
     "news": [
-      "Snowflake Earnings Preview: Too Much Growth To Ignore",
-      "Steve Cohen\u2019s 10 Biggest Bets for 2027",
-      "Palantir Closed 212 Deals Worth at Least $1 Million. Here\u2019s What That Means for Its Growth"
+      "Salesforce Keeps Sliding: Why Guggenheim Sees 64% Upside",
+      "62% Upside for Snowflake? Mizuho Thinks So, and Here\u2019s How",
+      "Microsoft Stocks Fall 1.9% Despite Snowflake's Multi-Billion-Dollar Azure Commitment"
     ],
-    "analyst_upgrade": true,
+    "analyst_upgrade": false,
     "earnings_beat": false
   },
-  "flags": []
+  "flags": [
+    "analyst trend not upgrading vs buy-rated thesis"
+  ]
 }
