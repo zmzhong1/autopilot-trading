@@ -1,22 +1,22 @@
 {
-  "ts": "2026-12-03T15:41:41+00:00",
+  "ts": "2026-12-07T15:41:32+00:00",
   "account_last4": "2732",
-  "total_value": 460.54386291,
-  "equity_value": 306.65386291,
-  "cash": 153.89,
-  "buying_power": 153.89,
+  "total_value": 445.949009735,
+  "equity_value": 291.869009735,
+  "cash": 154.08,
+  "buying_power": 154.08,
   "positions": [
     {
       "symbol": "AAPL",
       "quantity": 0.305889,
       "average_buy_price": 328.13,
-      "market_value": 105.45
+      "market_value": 106.34
     },
     {
       "symbol": "NVDA",
       "quantity": 0.762232,
       "average_buy_price": 194.05,
-      "market_value": 113.16
+      "market_value": 99.94
     },
     {
       "symbol": "MSFT",
@@ -27,11 +27,11 @@
   ],
   "open_orders": [],
   "quotes": {
-    "NVDA": 148.465,
-    "AAPL": 344.74
+    "AAPL": 347.6378,
+    "NVDA": 131.11
   },
   "fractional_ok": {
-    "NVDA": true,
-    "AAPL": true
+    "AAPL": true,
+    "NVDA": true
   }
 }
