@@ -1,7 +1,7 @@
 {
   "snapshot": {
     "ticker": "F",
-    "researched_at": "2026-12-08T00:40:29+00:00",
+    "researched_at": "2026-12-08T22:32:57+00:00",
     "name": "Ford Motor Co",
     "industry": "Automobiles",
     "market_cap": 48357.86273724958,
@@ -12,9 +12,9 @@
       "current ratio": 1.08
     },
     "news": [
-      "Tesla\u2019s $29,990 Cybercab \u201cOnly Moves With a $299-a-Month Subscription,\u201d per Electrek. Problem for Consumers, Recurring Revenue for Tesla",
-      "Musk Promises a \u201cCybertruck V2\u201d Made With Optimus. Pickups Are 15% of the U.S. Market",
-      "S&P 500 Most-Active Stocks on Dec. 7: Ford Leads Volume"
+      "Ford names next chief sustainability officer. What that job's about",
+      "Tesla\u2019s Sky-High Valuation: Can Robotaxis and Robotics Justify a 167x Forward P/E?",
+      "What Will Decide Ford Stock Over The Next Six Months?"
     ],
     "analyst_upgrade": true,
     "earnings_beat": false

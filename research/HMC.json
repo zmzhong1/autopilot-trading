@@ -1,7 +1,7 @@
 {
   "snapshot": {
     "ticker": "HMC",
-    "researched_at": "2026-12-08T00:40:38+00:00",
+    "researched_at": "2026-12-08T22:33:05+00:00",
     "name": "Honda Motor Co Ltd",
     "industry": "Automobiles",
     "market_cap": 7138939.476074,
@@ -12,9 +12,9 @@
       "current ratio": 1.32
     },
     "news": [
-      "Key Tesla and GM supplier makes a major comeback after cyberattack",
-      "EV Company News For The Month Of November 2026",
-      "Should New CEO Appointment Require Action From Honda (TSE:7267) Investors?"
+      "Honda to appoint Mahito Shikama to president",
+      "Trucks, Sedans and Hybrids Parked on Your Street: $90,000 Across These 3 Automakers Pays More Than $2,900 a Year",
+      "Key Tesla and GM supplier makes a major comeback after cyberattack"
     ],
     "analyst_upgrade": false,
     "earnings_beat": false

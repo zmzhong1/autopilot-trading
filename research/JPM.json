@@ -1,7 +1,7 @@
 {
   "snapshot": {
     "ticker": "JPM",
-    "researched_at": "2026-12-08T00:40:42+00:00",
+    "researched_at": "2026-12-08T22:33:09+00:00",
     "name": "JPMorgan Chase & Co.",
     "industry": "Banking",
     "market_cap": 835932.8119646893,
@@ -12,9 +12,9 @@
       "ROE %": 17.91
     },
     "news": [
-      "JPMorgan is Falling Behind on Tokenization, Despite $7 Billion in Volume",
-      "Why GE Vernova Stock Got Mashed on Monday",
-      "JPMorgan Chase & Co. Elects Paul Ryan to its Board of Directors"
+      "Stock Market Today: Dow's Gains Exceed 300 Points; Cybersecurity Companies Flying High",
+      "JPMorganChase Declares Common Stock Dividend",
+      "JPMorgan Says It Found No Evidence of Alleged Data Leak. Jamie Dimon Has Bigger Tech Worries."
     ],
     "analyst_upgrade": true,
     "earnings_beat": false

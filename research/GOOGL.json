@@ -1,7 +1,7 @@
 {
   "snapshot": {
     "ticker": "GOOGL",
-    "researched_at": "2026-12-08T00:40:33+00:00",
+    "researched_at": "2026-12-08T22:33:01+00:00",
     "name": "Alphabet Inc.",
     "industry": "Media",
     "market_cap": 3537598.5,
@@ -13,9 +13,9 @@
       "current ratio": 2.79
     },
     "news": [
-      "Tesla\u2019s $29,990 Cybercab \u201cOnly Moves With a $299-a-Month Subscription,\u201d per Electrek. Problem for Consumers, Recurring Revenue for Tesla",
-      "Waymo\u2019s Sensor Stack Is \u201can Albatross,\u201d Says Top VC Steve Jurvetson. That\u2019s a Warning for Alphabet",
-      "Wall Street is sorting the AI trade by who can pay for it"
+      "\u201cDo You Really Need an iPhone Anymore?\u201d Asks M.G. Siegler. Apple Is Weighing an App Store for AI Agents",
+      "Intellicheck Appoints Former Google Privacy and Data Protection Executive Rob Leathern to Board of Directors",
+      "Optical Character Recognition (OCR) Market Forecast to Grow from $16.8 Billion (2025) to $56.8 Billion by 2032, Profiling ABBYY, Adobe, Google, IBM, Microsoft & Other Key Players"
     ],
     "analyst_upgrade": false,
     "earnings_beat": false
