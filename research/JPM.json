@@ -1,25 +1,23 @@
 {
   "snapshot": {
     "ticker": "JPM",
-    "researched_at": "2026-12-01T00:15:57+00:00",
+    "researched_at": "2026-12-08T00:40:42+00:00",
     "name": "JPMorgan Chase & Co.",
     "industry": "Banking",
-    "market_cap": 855929.5136992286,
+    "market_cap": 835932.8119646893,
     "metrics": {
-      "P/E": 13.06,
+      "P/E": 12.74,
       "net margin %": 33.26,
       "rev growth %": 108.98,
       "ROE %": 17.91
     },
     "news": [
-      "Strategy Dropped 39% in November. Can MSTR Stock Get Back to $200 in 2027?",
-      "JPMorgan Names ASML Its Top European Chip Stock",
-      "JPMorgan Chase (JPM) Joins $400 Million Municipal Bond Rate Rigging Settlement"
+      "JPMorgan is Falling Behind on Tokenization, Despite $7 Billion in Volume",
+      "Why GE Vernova Stock Got Mashed on Monday",
+      "JPMorgan Chase & Co. Elects Paul Ryan to its Board of Directors"
     ],
-    "analyst_upgrade": false,
+    "analyst_upgrade": true,
     "earnings_beat": false
   },
-  "flags": [
-    "analyst trend not upgrading vs buy-rated thesis"
-  ]
+  "flags": []
 }

@@ -1,21 +1,21 @@
 {
   "snapshot": {
     "ticker": "GS",
-    "researched_at": "2026-12-01T00:15:50+00:00",
+    "researched_at": "2026-12-08T00:40:36+00:00",
     "name": "The Goldman Sachs Group, Inc.",
     "industry": "Financial Services",
-    "market_cap": 239553.5875880535,
+    "market_cap": 231180.33256506405,
     "metrics": {
-      "P/E": 10.58,
+      "P/E": 10.66,
       "net margin %": 15.77,
       "rev growth %": 10.5,
       "ROE %": 17.9,
       "current ratio": 0.3
     },
     "news": [
-      "SpaceX and Tesla Near Record Merger That Would Combine 30,000 Bitcoin",
-      "Dow Jones Top Gainers: Alphabet, Boeing, Caterpillar and Goldman Sachs Lead Today's Session",
-      "Goldman Sachs pullback offers buying opportunity ahead of capital markets recovery, UBS says"
+      "Dow Jones Losers on Dec. 7, 2026: NVDA, CAT, BA and GS Fall",
+      "Goldman Sachs sends clear sign to airline investors",
+      "Blue Origin Takes $10 Billion From Outsiders to Chase SpaceX"
     ],
     "analyst_upgrade": true,
     "earnings_beat": false

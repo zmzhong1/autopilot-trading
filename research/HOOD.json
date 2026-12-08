@@ -1,24 +1,27 @@
 {
   "snapshot": {
     "ticker": "HOOD",
-    "researched_at": "2026-12-01T00:15:55+00:00",
+    "researched_at": "2026-12-08T00:40:40+00:00",
     "name": "Robinhood Markets, Inc.",
     "industry": "Financial Services",
-    "market_cap": 62413.04587510616,
+    "market_cap": 62214.937286120774,
     "metrics": {
-      "P/E": 31.46,
+      "P/E": 31.36,
       "net margin %": 39.04,
       "rev growth %": 20.88,
       "ROE %": 20.92,
       "current ratio": 1.24
     },
     "news": [
-      "Robinhood targets January launch for weekend stock trading, WSJ reports",
-      "Robinhood Markets vs. Upstart: Which Financial Stock Is a Better Buy for 2027?",
-      "Nasdaq and NYSE Arca Are Set to Launch 23-Hour Stock Trading on Dec. 6"
+      "Chamath\u2019s Top Pair Trade Is \u201cShort Crypto.\u201d Coinbase\u2019s CEO Pushes Back. Who\u2019s Right?",
+      "Robinhood Aims to Win Millionaire Investors With New Private Client Service",
+      "Coinbase vs. Robinhood: Which Crypto Stock Has the Edge Ahead of 2027?"
     ],
-    "analyst_upgrade": true,
+    "analyst_upgrade": false,
     "earnings_beat": false
   },
-  "flags": []
+  "flags": [
+    "thesis stale (review due 2026-12-03)",
+    "analyst trend not upgrading vs buy-rated thesis"
+  ]
 }

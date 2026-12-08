@@ -1,10 +1,10 @@
 {
   "snapshot": {
     "ticker": "F",
-    "researched_at": "2026-12-01T00:15:45+00:00",
+    "researched_at": "2026-12-08T00:40:29+00:00",
     "name": "Ford Motor Co",
     "industry": "Automobiles",
-    "market_cap": 49156.507792403085,
+    "market_cap": 48357.86273724958,
     "metrics": {
       "net margin %": -4.17,
       "rev growth %": -1.38,
@@ -12,14 +12,12 @@
       "current ratio": 1.08
     },
     "news": [
-      "Bullish Crossover Suggests Ford Stock Has More Room to Run",
-      "S&P 500 Most Active Stocks: Nov. 30, 2026",
-      "What Does Ford Motor (F) Recall Of 223,472 F 150 Trucks Mean?"
+      "Tesla\u2019s $29,990 Cybercab \u201cOnly Moves With a $299-a-Month Subscription,\u201d per Electrek. Problem for Consumers, Recurring Revenue for Tesla",
+      "Musk Promises a \u201cCybertruck V2\u201d Made With Optimus. Pickups Are 15% of the U.S. Market",
+      "S&P 500 Most-Active Stocks on Dec. 7: Ford Leads Volume"
     ],
-    "analyst_upgrade": false,
+    "analyst_upgrade": true,
     "earnings_beat": false
   },
-  "flags": [
-    "analyst trend not upgrading vs buy-rated thesis"
-  ]
+  "flags": []
 }
