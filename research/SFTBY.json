@@ -1,27 +1,26 @@
 {
   "snapshot": {
     "ticker": "SFTBY",
-    "researched_at": "2026-12-03T13:41:40+00:00",
+    "researched_at": "2026-12-10T01:39:41+00:00",
     "name": "SoftBank Group Corp",
     "industry": "Telecommunication",
-    "market_cap": 18467011.716309,
+    "market_cap": 19191991.774414,
     "metrics": {
-      "P/E": 14.09,
+      "P/E": 14.65,
       "net margin %": 15.79,
       "rev growth %": 10.47,
       "ROE %": 7.7,
       "current ratio": 0.97
     },
     "news": [
-      "Asian stocks are mixed as the Nvidia inquiry widens in the US",
-      "Broadcom\u2019s OpenAI Chips Are Being Financed \u201cin the High Teens.\u201d Here\u2019s How Much Rides on It",
-      "OpenAI Reportedly in Talks to Deploy 300 MW of Custom AI Chips at SB Energy\u2019s Texas Data Centre"
+      "Adding Another Big Name To My First AI Casualties List",
+      "SoftBank Group Stocks Jump 7.52% as Tokyo's AI Trade Snaps Back",
+      "Arm Dropped 10% in a Week as Hunterbrook Claims SoftBank Is \u201cPropping Up\u201d Arm. Time to Sell, or Load Up?"
     ],
     "analyst_upgrade": false,
     "earnings_beat": false
   },
   "flags": [
-    "thesis stale (review due 2026-11-24)",
     "analyst trend not upgrading vs buy-rated thesis"
   ]
 }

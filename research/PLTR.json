@@ -1,26 +1,24 @@
 {
   "snapshot": {
     "ticker": "PLTR",
-    "researched_at": "2026-12-03T13:41:39+00:00",
+    "researched_at": "2026-12-10T01:39:39+00:00",
     "name": "Palantir Technologies Inc.",
     "industry": "Technology",
-    "market_cap": 442961.99521223985,
+    "market_cap": 453973.3859803796,
     "metrics": {
-      "P/E": 120.73,
+      "P/E": 123.73,
       "net margin %": 50.34,
       "rev growth %": 87.06,
       "ROE %": 39.84,
       "current ratio": 7.1
     },
     "news": [
-      "Cathie Wood\u2019s ARK Invest Sells Fintech Stock That Is Up 21% This Quarter, Trims NVDA, CRWD, PLTR Stakes",
-      "Datadog vs. Palantir Technologies: Which Tech Stock Is a Better Buy for 2027?",
-      "Palantir Technologies (PLTR) Wins Fresh Analyst Backing, Is The Stock Fully Valued?"
+      "Dow Jones Futures: Nvidia 10-Q Filing, Broadcom Earnings In Focus After Stocks Rally Off Fed Lows",
+      "Palantir Technologies Inc. (PLTR) Beats Stock Market Upswing: What Investors Need to Know",
+      "10 Tech Stocks Insiders Are Selling Right Now"
     ],
     "analyst_upgrade": true,
     "earnings_beat": false
   },
-  "flags": [
-    "thesis stale (review due 2026-11-25)"
-  ]
+  "flags": []
 }

@@ -1,26 +1,27 @@
 {
   "snapshot": {
     "ticker": "NOK",
-    "researched_at": "2026-12-03T13:41:32+00:00",
+    "researched_at": "2026-12-10T01:39:33+00:00",
     "name": "Nokia Oyj",
     "industry": "Communications",
-    "market_cap": 42238.293497,
+    "market_cap": 40812.24256,
     "metrics": {
-      "P/E": 54.22,
+      "P/E": 52.39,
       "net margin %": 3.78,
       "rev growth %": 4.82,
       "ROE %": 3.68,
       "current ratio": 1.46
     },
     "news": [
-      "European Equities Traded in the US as American Depositary Receipts Rise Sharply in Wednesday Trading",
-      "Is Inseego Stock Near $4 Cheap For A Reason?",
-      "Bell and Nokia bring AI-powered network technology to Bell's commercial 5G network"
+      "NVIDIA (NVDA) Lands 6G Digital Twin Deal As Bargain Or Risk Debate Deepens",
+      "European Equities Traded in the US as American Depositary Receipts Edge Higher Wednesday",
+      "AI-Native Connectivity as the Digital Backbone of System Resilience"
     ],
     "analyst_upgrade": false,
     "earnings_beat": false
   },
   "flags": [
+    "thesis stale (review due 2026-12-08)",
     "analyst trend not upgrading vs buy-rated thesis"
   ]
 }

@@ -1,21 +1,21 @@
 {
   "snapshot": {
     "ticker": "ORCL",
-    "researched_at": "2026-12-03T13:41:35+00:00",
+    "researched_at": "2026-12-10T01:39:36+00:00",
     "name": "Oracle Corporation",
     "industry": "Technology",
-    "market_cap": 333353.7921587765,
+    "market_cap": 308971.90350963676,
     "metrics": {
-      "P/E": 17.95,
+      "P/E": 15.97,
       "net margin %": 26.36,
       "rev growth %": 21.62,
       "ROE %": 42.58,
       "current ratio": 1.17
     },
     "news": [
-      "Bitcoin Dives, Cryptocurrency Stocks Jump: Tech Giants, U.S. Government Urge 'Post Quantum' Shift Amid AI Gains",
-      "CoreWeave Owners Carry A Rate Risk Oracle's Mostly Don't",
-      "Cybersecurity Stocks Surge As Apple, Google And Other Tech Giants Back Encryption Upgrades Amid AI Threats"
+      "Oracle\u2019s Forward P/E Is 11x, 47% Below Its 5-Year Average of 21x. Is the Discount Earned?",
+      "Glob.AI, Globant's AI-Native Services Platform, Launches Three New Application Management Services for SAP, Oracle JD Edwards and Salesforce",
+      "Oracle (ORCL) Rises Higher Than Market: Key Facts"
     ],
     "analyst_upgrade": true,
     "earnings_beat": false

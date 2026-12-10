@@ -1,21 +1,21 @@
 {
   "snapshot": {
     "ticker": "NVDA",
-    "researched_at": "2026-12-03T13:41:34+00:00",
+    "researched_at": "2026-12-10T01:39:35+00:00",
     "name": "NVIDIA Corporation",
     "industry": "Semiconductors",
-    "market_cap": 3656451.9572662273,
+    "market_cap": 3200962.015044273,
     "metrics": {
-      "P/E": 16.69,
+      "P/E": 13.83,
       "net margin %": 62.53,
       "rev growth %": 93.33,
       "ROE %": 106.67,
       "current ratio": 4.08
     },
     "news": [
-      "Tencent Stocks Slip 1.43% as It Weighs Moving Half Its Nvidia Budget Home",
-      "Why Wealthy Investors Own 500 Individual Stocks Instead of an S&P 500 Fund: The Losers Erase the Tax Bill on the Winners",
-      "Will The New Permitting Bill Cut Your Power Bill?"
+      "Jensen Huang to be paid $1 a year, Nvidia says in delayed filing",
+      "Nvidia cuts Jensen Huang\u2019s pay to $1 in wake of \u2018spy\u2019 sex scandal",
+      "Broadcom Inc. Q4 2026 Earnings Call: Recap of $AVGO Earnings, Stock Forecast"
     ],
     "analyst_upgrade": false,
     "earnings_beat": true

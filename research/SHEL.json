@@ -1,21 +1,21 @@
 {
   "snapshot": {
     "ticker": "SHEL",
-    "researched_at": "2026-12-03T13:41:42+00:00",
+    "researched_at": "2026-12-10T01:39:43+00:00",
     "name": "Shell PLC",
     "industry": "Energy",
-    "market_cap": 210681.169321,
+    "market_cap": 213603.769262,
     "metrics": {
-      "P/E": 8.39,
+      "P/E": 8.51,
       "net margin %": 10.18,
       "rev growth %": 19.41,
       "ROE %": 17.99,
       "current ratio": 1.38
     },
     "news": [
-      "Top Stock Reports for Shell, Amgen & Wells Fargo",
-      "Sector Update: Energy Stocks Advance Pre-Bell Wednesday",
-      "Will ExxonMobil's Growth Strategy Boost Cash Flows Through 2030?"
+      "How Investors May Respond To Shell (LSE:SHEL) Analyst Upgrade And Dividend Hope",
+      "Sector Update: Energy Stocks Softer Late Afternoon",
+      "Market Chatter: Shell Looking to Sell Majority Stake in Idled Louisiana Refinery"
     ],
     "analyst_upgrade": false,
     "earnings_beat": false

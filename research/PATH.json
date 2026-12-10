@@ -1,24 +1,24 @@
 {
   "snapshot": {
     "ticker": "PATH",
-    "researched_at": "2026-12-03T13:41:37+00:00",
+    "researched_at": "2026-12-10T01:39:38+00:00",
     "name": "UiPath Inc",
     "industry": "Technology",
-    "market_cap": 6201.752956079869,
+    "market_cap": 5102.114404210629,
     "metrics": {
-      "P/E": 17.14,
+      "P/E": 14.1,
       "net margin %": 21.03,
       "rev growth %": 14.98,
       "ROE %": 18.42,
       "current ratio": 2.39
     },
     "news": [
-      "Stock Market Today, Dec. 2: UiPath Slides Ahead of Earnings as Analysts Cut Price Targets",
-      "UiPath Gears Up For Q3 Print; Here Are The Recent Forecast Changes From Wall Street's Most Accurate Analysts",
-      "UiPath to Participate at Upcoming Investor Conferences"
+      "UiPath, Inc. (PATH) Presents at Barclays 24th Annual Global Technology Conference Transcript",
+      "UiPath: The Buying Opportunity I Have Been Waiting For, Booming Profits Ahead (Upgrade)",
+      "UiPath, Inc. (PATH) Presents at 10th Annual Wells Fargo TMT Summit Transcript"
     ],
     "analyst_upgrade": false,
-    "earnings_beat": false
+    "earnings_beat": true
   },
   "flags": []
 }
