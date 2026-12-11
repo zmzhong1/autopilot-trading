@@ -1,10 +1,10 @@
 {
   "snapshot": {
     "ticker": "SONY",
-    "researched_at": "2026-12-04T19:50:26+00:00",
+    "researched_at": "2026-12-11T04:36:10+00:00",
     "name": "Sony Group Corp",
     "industry": "Consumer products",
-    "market_cap": 25533124.67627,
+    "market_cap": 24887241.503906,
     "metrics": {
       "net margin %": -1.03,
       "rev growth %": 8.0,
@@ -12,9 +12,9 @@
       "current ratio": 1.25
     },
     "news": [
-      "This Day 32 Years Ago, Sony Released the PlayStation and Built the World\u2019s Largest Gaming Company",
-      "Sony Group Corporation Announces Status of Repurchase of Shares of Common Stock",
-      "COLORSxSTUDIOS AND SONY INTRODUCE NEIRO \u97f3\u8272, A NEW JOINTLY DEVELOPED GLOBAL PROGRAM EXPLORING WHAT MAKES AN ARTIST'S SOUND THEIR OWN"
+      "GTA VI Online & PS Plus Pricing Power Sony Group Corporation\u2019s (SONY) Outperformance",
+      "Bull of the Day: Take-Two Interactive (TTWO)",
+      "Automotive Optoelectronics Market Forecast to Grow from $7.37 Billion (2026) to $10.64 Billion by 2030, Profiling Samsung Electronics, Sony, Valeo, Infineon & 16 Other Key Players"
     ],
     "analyst_upgrade": false,
     "earnings_beat": false

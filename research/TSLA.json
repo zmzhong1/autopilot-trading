@@ -1,24 +1,26 @@
 {
   "snapshot": {
     "ticker": "TSLA",
-    "researched_at": "2026-12-04T19:50:38+00:00",
+    "researched_at": "2026-12-11T04:36:22+00:00",
     "name": "Tesla Inc",
     "industry": "Automobiles",
-    "market_cap": 1678973.4976578332,
+    "market_cap": 1375045.9018799516,
     "metrics": {
-      "P/E": 521.21,
+      "P/E": 428.44,
       "net margin %": 3.11,
       "rev growth %": 8.3,
       "ROE %": 3.76,
       "current ratio": 1.74
     },
     "news": [
-      "Tesla Has \u201c1.7 Million Paid FSD Customers,\u201d Musk Says. That\u2019s a Problem for Mobileye",
-      "Musk Says Tesla\u2019s AI5 Chip \u201cHopefully Reaches Volume Production in Q2 Next Year.\u201d Optimus Gets It First",
-      "Musk Says Tesla\u2019s FSD Is \u201c7 Times Safer\u201d Than Human Drivers. That\u2019s a Long-Term Risk for Progressive and Allstate"
+      "As the Tesla-SpaceX Merger Talks End, Only One of the Stocks Is a Buy",
+      "Tesla Stock Dropped After the SpaceX Merger Was Called Off. It's Still Overvalued.",
+      "What Makes Tesla (TSLA) a Compelling \u201cTrillion Dollar\u201d Company as we Enter 2027?"
     ],
     "analyst_upgrade": true,
     "earnings_beat": false
   },
-  "flags": []
+  "flags": [
+    "thesis stale (review due 2026-12-10)"
+  ]
 }

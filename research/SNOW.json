@@ -1,25 +1,26 @@
 {
   "snapshot": {
     "ticker": "SNOW",
-    "researched_at": "2026-12-04T19:50:24+00:00",
+    "researched_at": "2026-12-11T04:36:08+00:00",
     "name": "Snowflake Inc.",
     "industry": "Technology",
-    "market_cap": 100057.60453782202,
+    "market_cap": 99518.71808508658,
     "metrics": {
-      "net margin %": -20.07,
-      "rev growth %": 32.04,
-      "ROE %": -53.56,
-      "current ratio": 0.94
+      "net margin %": -17.22,
+      "rev growth %": 35.8,
+      "ROE %": -55.42,
+      "current ratio": 1.41
     },
     "news": [
-      "Salesforce Keeps Sliding: Why Guggenheim Sees 64% Upside",
-      "62% Upside for Snowflake? Mizuho Thinks So, and Here\u2019s How",
-      "Microsoft Stocks Fall 1.9% Despite Snowflake's Multi-Billion-Dollar Azure Commitment"
+      "Snowflake\u2019s CEO on Snowpark: \u201cIt Didn\u2019t Go Well.\u201d Rare Candor, and a Lesson for Its AI Push",
+      "Figma vs. Snowflake: Which Stock Is a Better Buy for 2027?",
+      "\u201cIf There\u2019s an AI Bust, Snowflake Is Going to Come Out Way Stronger\u201d, Says Snowflake\u2019s CEO"
     ],
     "analyst_upgrade": false,
     "earnings_beat": false
   },
   "flags": [
+    "thesis stale (review due 2026-12-10)",
     "analyst trend not upgrading vs buy-rated thesis"
   ]
 }

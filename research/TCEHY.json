@@ -1,24 +1,26 @@
 {
   "snapshot": {
     "ticker": "TCEHY",
-    "researched_at": "2026-12-04T19:50:31+00:00",
+    "researched_at": "2026-12-11T04:36:15+00:00",
     "name": "Tencent Holdings Ltd",
     "industry": "Media",
-    "market_cap": 3108417.319336,
+    "market_cap": 3131117.716698,
     "metrics": {
-      "P/E": 11.19,
+      "P/E": 11.3,
       "net margin %": 29.39,
       "rev growth %": 10.02,
       "ROE %": 20.52,
       "current ratio": 1.29
     },
     "news": [
-      "Can China Reverse-Engineer Nvidia Chips? This Analyst Says Software Is the \u2018Toughest Part\u2019",
-      "Flyme AIOS Integrates Three Leading AI Agents into Flyme AI Assistant in Major Over the Air Update",
-      "Alibaba Stocks Edge Lower as It Shifts Nvidia Budget to T-Head Chips"
+      "Tencent Goes Deeper Into Ubisoft as the Turnaround Gets More Expensive",
+      "A $488 Million Reason Why Ubisoft Stock Is Soaring Today",
+      "Alibaba Is Down 44% This Year. Wu Now Sees Positive Cash Flow in \u201cthe Second Half of 2028\u201d"
     ],
     "analyst_upgrade": true,
     "earnings_beat": false
   },
-  "flags": []
+  "flags": [
+    "thesis stale (review due 2026-12-08)"
+  ]
 }
