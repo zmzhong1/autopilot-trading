@@ -1,24 +1,24 @@
 {
   "snapshot": {
     "ticker": "WMT",
-    "researched_at": "2026-07-02T13:17:31+00:00",
-    "name": "Walmart Inc",
+    "researched_at": "2026-12-12T04:25:24+00:00",
+    "name": "Walmart Inc.",
     "industry": "Retail",
-    "market_cap": 963166.32,
+    "market_cap": 979897,
     "metrics": {
-      "P/E": 40.49,
-      "net margin %": 3.13,
-      "rev growth %": 5.87,
-      "ROE %": 23.92,
-      "current ratio": 0.77
+      "P/E": 47.19,
+      "net margin %": 2.8,
+      "rev growth %": 5.99,
+      "ROE %": 21.28,
+      "current ratio": 0.81
     },
     "news": [
-      "Meta Declares War on the Cloud Giants, and Chip Stocks Pay the Price",
-      "3 Profitable Stocks with Questionable Fundamentals",
-      "Walmart (WMT) Is Down 8.6% After Slowing U.S. Comps Raise Questions On Margin Strategy"
+      "US Fintech Weekly: Affirm Secures Bank Charter As Fed Rate Hike And Crypto Slump Pressure Brokerages",
+      "Walmart (WMT) Just Gave Investors Something To Think About",
+      "Bank of America Warns That Walmart and Costco May Not Be the Safe Havens Investors Think They Are"
     ],
     "analyst_upgrade": false,
-    "earnings_beat": false
+    "earnings_beat": true
   },
   "flags": [
     "analyst trend not upgrading vs buy-rated thesis"

@@ -1,21 +1,21 @@
 {
   "snapshot": {
     "ticker": "TSM",
-    "researched_at": "2026-07-01T13:52:15+00:00",
+    "researched_at": "2026-12-12T04:25:20+00:00",
     "name": "Taiwan Semiconductor Manufacturing Co Ltd",
     "industry": "Semiconductors",
-    "market_cap": 61459714.863281,
+    "market_cap": 54717286.523438,
     "metrics": {
-      "P/E": 31.86,
-      "net margin %": 47.0,
-      "rev growth %": 30.66,
-      "ROE %": 36.93,
-      "current ratio": 2.49
+      "P/E": 21.48,
+      "net margin %": 51.53,
+      "rev growth %": 36.17,
+      "ROE %": 41.19,
+      "current ratio": 2.58
     },
     "news": [
-      "More Bark, More Beta: Corgi Debuts 31 Single-Stock ETFs Covering Nvidia, Tesla And More",
-      "Taiwan Semiconductor Manufacturing Company Limited - Depositary Receipt (TSM) Price Target Increased by 13.92% to 496.82",
-      "Monolithic Power Systems shares are trading higher after Stifel maintained its Buy rating on the stock and raised its price target from $1300 to $1500."
+      "Tracking Stanley Druckenmiller's Duquesne Family Office Portfolio - Q3 2026 Update",
+      "TSMC (TSM) Exceeds Market Returns: Some Facts to Consider",
+      "AMD Is Down 19% in a Month as NVIDIA\u2019s Turmoil Hits AI Chip Stocks. What Will It Take to Get AMD Stock Back to $500?"
     ],
     "analyst_upgrade": false,
     "earnings_beat": false
