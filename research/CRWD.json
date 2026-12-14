@@ -1,24 +1,24 @@
 {
   "snapshot": {
     "ticker": "CRWD",
-    "researched_at": "2026-11-23T22:50:46+00:00",
+    "researched_at": "2026-12-14T11:38:09+00:00",
     "name": "CrowdStrike Holdings, Inc.",
     "industry": "Technology",
-    "market_cap": 212794.13540396167,
+    "market_cap": 238480.0508793392,
     "metrics": {
-      "P/E": 4018.67,
+      "P/E": 4079.37,
       "net margin %": 1.08,
       "rev growth %": 24.3,
       "ROE %": 1.29,
       "current ratio": 1.57
     },
     "news": [
-      "US Equity Markets Rise After Nvidia Reinstates Jensen Huang as CEO",
-      "Zscaler Stock Surged on CrowdStrike's $43.9 Billion Buyout. Here's How Much Shareholders Will Actually Get",
-      "Sector Update: Tech Stocks Jump Late Afternoon"
+      "Jim Cramer's bold move on 2 AI stocks looks increasingly timely",
+      "Palo Alto and Cloudflare Are \u201cthe Next Generation AI Based Security,\u201d per Ted Mortonson. Money Is Following",
+      "Michael Burry Takes Aim at Palo Alto Networks Due to Its Rich Valuation, But PANW Stock Still Is a Good Buy Here"
     ],
     "analyst_upgrade": false,
-    "earnings_beat": false
+    "earnings_beat": true
   },
   "flags": [
     "analyst trend not upgrading vs buy-rated thesis"

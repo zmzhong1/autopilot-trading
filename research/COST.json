@@ -1,24 +1,26 @@
 {
   "snapshot": {
     "ticker": "COST",
-    "researched_at": "2026-11-23T22:50:43+00:00",
+    "researched_at": "2026-12-14T11:38:07+00:00",
     "name": "Costco Wholesale Corp",
     "industry": "Retail",
-    "market_cap": 483028.70938349515,
+    "market_cap": 465505.51940350205,
     "metrics": {
-      "P/E": 52.94,
-      "net margin %": 3.04,
-      "rev growth %": 10.14,
-      "ROE %": 28.02,
-      "current ratio": 1.06
+      "P/E": 47.8,
+      "net margin %": 3.13,
+      "rev growth %": 11.14,
+      "ROE %": 31.1,
+      "current ratio": 0.83
     },
     "news": [
-      "She Picks a Medicare Advantage Plan With Costco\u2019s Name on It, Expecting Familiar Prices to Reach Her Medical Bills. The New SCAN Partnership Still Leaves Her Facing the Plan\u2019s Copays and Out-of-Pocket Limit",
-      "Target Has \u201cOut-Comped Walmart Three Quarters in a Row.\u201d Walmart Still Trades at More Than 2x Its Multiple",
-      "Jensen Huang's return to Nvidia: Long or short accountability?"
+      "BofA names top picks in European hearing aids sector",
+      "Costco Stock Faces Reality Check After Worst Week Since May \u2013 Here\u2019s What Analysts See Ahead",
+      "UBS stays bullish on Costco as tariff refunds cut members' prices"
     ],
-    "analyst_upgrade": true,
+    "analyst_upgrade": false,
     "earnings_beat": false
   },
-  "flags": []
+  "flags": [
+    "analyst trend not upgrading vs buy-rated thesis"
+  ]
 }

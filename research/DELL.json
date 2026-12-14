@@ -1,26 +1,26 @@
 {
   "snapshot": {
     "ticker": "DELL",
-    "researched_at": "2026-11-23T22:50:48+00:00",
+    "researched_at": "2026-12-14T11:38:11+00:00",
     "name": "Dell Technologies Inc",
     "industry": "Technology",
-    "market_cap": 217325.87894781175,
+    "market_cap": 188287.4149195794,
     "metrics": {
-      "P/E": 15.54,
-      "net margin %": 7.53,
-      "rev growth %": 49.03,
+      "P/E": 12.15,
+      "net margin %": 8.65,
+      "rev growth %": 72.09,
       "ROE %": 130.7,
-      "current ratio": 0.96
+      "current ratio": 1.05
     },
     "news": [
-      "Stock Market Today: Dow Surges As Trump Says This On Huang's Nvidia Return; AI Plays Rocket (Live Coverage)",
-      "Why Walmart and Other Defensive Stocks Are Losing Their Luster",
-      "5 Stocks Up 20% Or More on Monday Following NVIDIA CEO Jensen Huang\u2019s Return"
+      "Oil Collapses, Airlines Soar (UAL) and Chips Bounce Back (AVGO), But Wall Street Still Books Its Second-Worst Week of 2026",
+      "Nvidia\u2019s Fall \u201cHas Already Been Steeper\u201d Than Cisco\u2019s Dot-Com Slide, per Joe Weisenthal. Is the Worst Over?",
+      "\u201cMore DRAM per Server, More NAND per Server.\u201d Units May Be Down, But Micron and Sandisk Still Win"
     ],
-    "analyst_upgrade": false,
-    "earnings_beat": false
+    "analyst_upgrade": true,
+    "earnings_beat": true
   },
   "flags": [
-    "analyst trend not upgrading vs buy-rated thesis"
+    "thesis stale (review due 2026-12-02)"
   ]
 }

@@ -1,26 +1,24 @@
 {
   "snapshot": {
     "ticker": "BABA",
-    "researched_at": "2026-11-23T22:50:36+00:00",
+    "researched_at": "2026-12-14T11:38:02+00:00",
     "name": "Alibaba Group Holding Limited",
     "industry": "Retail",
-    "market_cap": 211566.9758926084,
+    "market_cap": 216790.0811661555,
     "metrics": {
-      "P/E": 22.77,
-      "net margin %": 7.39,
-      "rev growth %": -17.23,
-      "ROE %": 7.43,
+      "P/E": 12.4,
+      "net margin %": 10.94,
+      "rev growth %": 5.6,
+      "ROE %": 10.81,
       "current ratio": 1.5
     },
     "news": [
-      "Alibaba Group Holding Limited Announces Grant of Awards Pursuant to the 2024 Plan",
-      "Susquehanna Maintains Positive on Alibaba Gr Hldgs, Lowers Price Target to $145",
-      "Pazhou Algorithm Competition: Turning AI Innovation into Real-World Impact"
+      "An Open-Model Ban Would \u201cCrater the Stock Market,\u201d Says Chamath Palihapitiya. Nvidia and Meta Have the Most to Lose",
+      "Opinion: China Alone Means \u201ca 40 to 50% Decline in Nvidia Profitability,\u201d per George Noble. Estimates Don\u2019t Show It",
+      "Opus 5.5 Is \u201cJust 3% of the Token Traffic\u201d but No. 1 on Spend, per Peter Diamandis. Anthropic Still Wins"
     ],
-    "analyst_upgrade": false,
+    "analyst_upgrade": true,
     "earnings_beat": false
   },
-  "flags": [
-    "analyst trend not upgrading vs buy-rated thesis"
-  ]
+  "flags": []
 }

@@ -1,10 +1,10 @@
 {
   "snapshot": {
     "ticker": "COIN",
-    "researched_at": "2026-11-23T22:50:41+00:00",
+    "researched_at": "2026-12-14T11:38:06+00:00",
     "name": "Coinbase Global, Inc.",
     "industry": "Financial Services",
-    "market_cap": 29425.87096,
+    "market_cap": 25822.43292,
     "metrics": {
       "net margin %": -12.46,
       "rev growth %": -26.62,
@@ -12,14 +12,12 @@
       "current ratio": 2.42
     },
     "news": [
-      "Strategy Is Still Down 45% in a Month: Can MSTR Stock Revisit $150 as Bitcoin Holds $60,000?",
-      "Why MoonPay wants a National Trust Bank",
-      "Crypto premarket wrap: What investors need to know before the bell"
+      "VanEck CEO Got His $60K Bitcoin Call Wrong But Says Michael Saylor, Coinbase And BlackRock Could Save BTC From Quantum Threat",
+      "COIN, HOOD And BLSH: Wells Fargo Cuts Coinbase, Robinhood, Bullish Price Targets In 2027 Outlook",
+      "Bitcoin\u2019s AI Security Gap: Cathie Wood Backs MIT Researcher\u2019s Concerns\u2013 Coinbase\u2019s Armstrong Backs Upgrades"
     ],
-    "analyst_upgrade": false,
+    "analyst_upgrade": true,
     "earnings_beat": false
   },
-  "flags": [
-    "analyst trend not upgrading vs buy-rated thesis"
-  ]
+  "flags": []
 }
