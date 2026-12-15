@@ -1,21 +1,21 @@
 {
   "snapshot": {
     "ticker": "GS",
-    "researched_at": "2026-12-08T22:33:03+00:00",
+    "researched_at": "2026-12-15T11:37:55+00:00",
     "name": "The Goldman Sachs Group, Inc.",
     "industry": "Financial Services",
-    "market_cap": 231180.33256506405,
+    "market_cap": 224494.42267694275,
     "metrics": {
-      "P/E": 10.66,
+      "P/E": 10.31,
       "net margin %": 15.77,
       "rev growth %": 10.5,
       "ROE %": 17.9,
       "current ratio": 0.3
     },
     "news": [
-      "Why Some Investors Want Brian Moynihan Out as Bank of America Stock Lags Top Peers",
-      "Goldman Sachs Raises Alternatives Fundraising Target to $150 Billion, Cites Strong Deal Backlog",
-      "Bezos\u2019 Blue Origin Is Now Worth Over $140 Billion, and Amazon and Nvidia Just Bought In"
+      "Could Coinbase Actually Climb 65%? Or Is Goldman Sachs Totally Wrong?",
+      "Credo Is Down 72% Since June. Goldman Sachs Still Sees 115% Upside",
+      "Goldman Sachs\u2019 Earnings and the Risk Jim Cramer Thinks May Be Priced In"
     ],
     "analyst_upgrade": true,
     "earnings_beat": false

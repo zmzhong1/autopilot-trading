@@ -1,21 +1,21 @@
 {
   "snapshot": {
     "ticker": "FCX",
-    "researched_at": "2026-12-08T22:32:59+00:00",
+    "researched_at": "2026-12-15T11:37:51+00:00",
     "name": "Freeport-McMoRan Inc",
     "industry": "Metals & Mining",
-    "market_cap": 75391.54120215944,
+    "market_cap": 69996.18062632359,
     "metrics": {
-      "P/E": 22.03,
+      "P/E": 20.79,
       "net margin %": 13.03,
       "rev growth %": 1.69,
       "ROE %": 17.33,
       "current ratio": 2.02
     },
     "news": [
-      "Freeport-McMoRan (FCX) Sees a More Significant Dip Than Broader Market: Some Facts to Know",
-      "Here's How Much $1000 Invested In Freeport-McMoRan 10 Years Ago Would Be Worth Today",
-      "An AI Hedge Fund Bet on Copper. Is Freeport-McMoRan (FCX) a Hidden AI Play?"
+      "Wells Fargo pokes holes in copper bull case, cuts ratings on major miners",
+      "Montero Mining adds former Freeport copper ground next to Avispa project in Chile",
+      "Montero Expands Avispa Copper-Molybdenum Project to 263 km2 in Northern Chile"
     ],
     "analyst_upgrade": false,
     "earnings_beat": false

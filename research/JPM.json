@@ -1,20 +1,20 @@
 {
   "snapshot": {
     "ticker": "JPM",
-    "researched_at": "2026-12-08T22:33:09+00:00",
+    "researched_at": "2026-12-15T11:38:00+00:00",
     "name": "JPMorgan Chase & Co.",
     "industry": "Banking",
-    "market_cap": 835932.8119646893,
+    "market_cap": 780988.2140261667,
     "metrics": {
-      "P/E": 12.74,
+      "P/E": 11.83,
       "net margin %": 33.26,
       "rev growth %": 108.98,
       "ROE %": 17.91
     },
     "news": [
-      "Stock Market Today: Dow's Gains Exceed 300 Points; Cybersecurity Companies Flying High",
-      "JPMorganChase Declares Common Stock Dividend",
-      "JPMorgan Says It Found No Evidence of Alleged Data Leak. Jamie Dimon Has Bigger Tech Worries."
+      "Top European utility stocks for 2027, according to JP Morgan",
+      "JPMorgan Chase (JPM) Faces New Defamation Claim Over Trump Account Closures",
+      "\u2018Someone\u2019s Gonna Get Hurt,\u2019 Jamie Dimon Just Warned About AI Data Center Debt. Here\u2019s What His 2006 Subprime Call Did to a 62-Year-Old With $100,000 in Bank Stocks"
     ],
     "analyst_upgrade": true,
     "earnings_beat": false

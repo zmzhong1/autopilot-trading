@@ -1,10 +1,10 @@
 {
   "snapshot": {
     "ticker": "F",
-    "researched_at": "2026-12-08T22:32:57+00:00",
+    "researched_at": "2026-12-15T11:37:50+00:00",
     "name": "Ford Motor Co",
     "industry": "Automobiles",
-    "market_cap": 48357.86273724958,
+    "market_cap": 46241.458663193676,
     "metrics": {
       "net margin %": -4.17,
       "rev growth %": -1.38,
@@ -12,9 +12,9 @@
       "current ratio": 1.08
     },
     "news": [
-      "Ford names next chief sustainability officer. What that job's about",
-      "Tesla\u2019s Sky-High Valuation: Can Robotaxis and Robotics Justify a 167x Forward P/E?",
-      "What Will Decide Ford Stock Over The Next Six Months?"
+      "Stock Market Today, Dec. 14: Stellantis Slides After Production Cuts and Analyst Downgrades",
+      "\u2018Tesla Makes Great Cars,\u2019 Says Elon Musk. The Stock Just Climbed 4%, but It\u2019s Still Down 11% in a Week After the SpaceX Merger Talks Collapsed",
+      "Most-Active S&P 500 Stocks in Today's US Session"
     ],
     "analyst_upgrade": true,
     "earnings_beat": false

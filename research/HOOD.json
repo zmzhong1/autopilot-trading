@@ -1,21 +1,21 @@
 {
   "snapshot": {
     "ticker": "HOOD",
-    "researched_at": "2026-12-08T22:33:07+00:00",
+    "researched_at": "2026-12-15T11:37:58+00:00",
     "name": "Robinhood Markets, Inc.",
     "industry": "Financial Services",
-    "market_cap": 62214.937286120774,
+    "market_cap": 60287.88558264885,
     "metrics": {
-      "P/E": 31.36,
+      "P/E": 30.39,
       "net margin %": 39.04,
       "rev growth %": 20.88,
       "ROE %": 20.92,
       "current ratio": 1.24
     },
     "news": [
-      "Insiders Are Buying These 3 Large Cap Stocks",
-      "How 23-hour stock trading works, and what Wall Street is learning from the rollout",
-      "SEC Proposes Tweaks for Brokers to Custody More Cryptoassets"
+      "Wells Fargo Slashes Coinbase Price Target 39%, Citing Slower Crypto Trading",
+      "Could Coinbase Actually Climb 65%? Or Is Goldman Sachs Totally Wrong?",
+      "Wells Fargo slashes Coinbase, Robinhood price targets"
     ],
     "analyst_upgrade": false,
     "earnings_beat": false
