@@ -1,26 +1,24 @@
 {
   "snapshot": {
     "ticker": "META",
-    "researched_at": "2026-12-02T09:17:48+00:00",
+    "researched_at": "2026-12-16T11:36:06+00:00",
     "name": "Meta Platforms, Inc.",
     "industry": "Media",
-    "market_cap": 1656367.4391363394,
+    "market_cap": 1681290.903380696,
     "metrics": {
-      "P/E": 21.52,
+      "P/E": 22.39,
       "net margin %": 31.15,
       "rev growth %": 27.53,
       "ROE %": 30.27,
       "current ratio": 1.9
     },
     "news": [
-      "Qualcomm Holds 2027 Forecast as Data Center Demand Outpaces Supply",
-      "Omnichat and ECCO Explore the Next Era of AI-Powered Conversational Commerce",
-      "J.P. Morgan\u2019s AI Playbook for 2027: 5 Stocks to Watch and Why"
+      "Zacks Investment Ideas feature highlights: Anthropic, Google, Meta, Microsoft, Amazon and Oracle",
+      "Anthropic Leads AI Stock Rebound as Chip Demand Fears Ease",
+      "Nvidia Gives Amazon Up to a Year to Pay for AI Chips. That\u2019s a Warning for Nvidia\u2019s Cash Flow"
     ],
     "analyst_upgrade": false,
     "earnings_beat": false
   },
-  "flags": [
-    "thesis stale (review due 2026-11-25)"
-  ]
+  "flags": []
 }

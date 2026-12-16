@@ -1,21 +1,21 @@
 {
   "snapshot": {
     "ticker": "MU",
-    "researched_at": "2026-12-02T09:17:56+00:00",
+    "researched_at": "2026-12-16T11:36:13+00:00",
     "name": "Micron Technology, Inc.",
     "industry": "Semiconductors",
-    "market_cap": 937105.9641623709,
+    "market_cap": 952067.278696114,
     "metrics": {
-      "P/E": 10.63,
+      "P/E": 11.49,
       "net margin %": 63.8,
       "rev growth %": 256.33,
       "ROE %": 91.77,
       "current ratio": 3.31
     },
     "news": [
-      "MU, SNDK, SKHY Start December Hot \u2014 Micron Inks Deals Past 2031, Says Even Minimum Prices Can Beat Past Margin Highs",
-      "Micron (MU) Stock Gets Fair Value Trim As Analysts Split On AI Memory Demand",
-      "Nvidia Says Micron Will Put Over $250 Billion Into U.S. Memory Manufacturing. That Competes With Its Buyback"
+      "Tom Lee Says Wall Street Is \u2018Over-Correcting\u2019 On Fed Rate Hike Fears \u2014 He Is Still \u2018Buying The AI Dip\u2019",
+      "NVDA, AVGO, MU, AMD Jump Overnight: China Reportedly Says Trump Is Open To More Chip Exports \u2014 Nvidia Misses BofA\u2019s Top 5 For 2027",
+      "The Zacks Analyst Blog Highlights NVIDIA, AMD, Micron Technology and Sandisk"
     ],
     "analyst_upgrade": false,
     "earnings_beat": false

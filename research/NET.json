@@ -1,10 +1,10 @@
 {
   "snapshot": {
     "ticker": "NET",
-    "researched_at": "2026-12-02T09:18:00+00:00",
+    "researched_at": "2026-12-16T11:36:17+00:00",
     "name": "Cloudflare, Inc.",
     "industry": "Technology",
-    "market_cap": 118342.32749281086,
+    "market_cap": 122271.65203561237,
     "metrics": {
       "net margin %": -8.75,
       "rev growth %": 35.73,
@@ -12,12 +12,14 @@
       "current ratio": 3.8
     },
     "news": [
-      "Why Quantum Stocks Aren\u2019t Sweating Anthropic\u2019s Encryption Breakthrough",
-      "What Moved Cloudflare Stock?",
-      "Investors Heavily Search Cloudflare, Inc. (NET): Here is What You Need to Know"
+      "Dow Jones Futures: Techs Signal Another Strong Open After Dow, Nvidia Hit New Lows",
+      "Why Cloudflare Stock Zoomed More Than 10% Higher Today",
+      "Dow Jones Futures: Dow, Nvidia Hit New Lows; Anthropic, SpaceX, Cloudflare Rise"
     ],
     "analyst_upgrade": true,
     "earnings_beat": false
   },
-  "flags": []
+  "flags": [
+    "thesis stale (review due 2026-12-08)"
+  ]
 }

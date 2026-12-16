@@ -1,21 +1,21 @@
 {
   "snapshot": {
     "ticker": "MS",
-    "researched_at": "2026-12-02T09:17:52+00:00",
+    "researched_at": "2026-12-16T11:36:10+00:00",
     "name": "Morgan Stanley",
     "industry": "Financial Services",
-    "market_cap": 273251.3289307973,
+    "market_cap": 247336.0432983706,
     "metrics": {
-      "P/E": 13.42,
+      "P/E": 12.18,
       "net margin %": 15.63,
       "rev growth %": 12.03,
       "ROE %": 17.81,
       "current ratio": 0.32
     },
     "news": [
-      "Morgan Stanley Stock And 2 Big US Banks Facing A New Stress Test",
-      "Morgan Stanley\u2019s 5 Best Data Center and Memory Stocks To Buy for 2027",
-      "Is Carrier Global Corporation Among the Morgan Stanley\u2019s Best Data Center and Memory Stocks To Buy for 2027?"
+      "The Zacks Analyst Blog Highlights Amazon, Morgan Stanley, Applied Materials and Alpha Pro Tech",
+      "The Market Prices \u201cRoughly a 7% Contraction\u201d in 2027 Earnings, per Morgan Stanley. Its Forecast Is 14% Growth. Who\u2019s Right?",
+      "Top Research Reports for Amazon, Morgan Stanley & Applied Materials"
     ],
     "analyst_upgrade": false,
     "earnings_beat": false

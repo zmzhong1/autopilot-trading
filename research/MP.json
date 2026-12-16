@@ -1,10 +1,10 @@
 {
   "snapshot": {
     "ticker": "MP",
-    "researched_at": "2026-12-02T09:17:50+00:00",
+    "researched_at": "2026-12-16T11:36:08+00:00",
     "name": "MP Materials Corp.",
     "industry": "Metals & Mining",
-    "market_cap": 6993.452538306677,
+    "market_cap": 5914.931405620588,
     "metrics": {
       "net margin %": -8.03,
       "rev growth %": 111.72,
@@ -12,9 +12,9 @@
       "current ratio": 6.75
     },
     "news": [
-      "Nvidia\u2019s Trump Bump May Be Fleeting, Judging by the Administration\u2019s Past Picks",
-      "MP Materials and USA Rare Earth Climb 6% as Thailand\u2019s Planned Mining Chemical Ban Keeps Non-China Supply in Focus; United States Antimony Surges 12%",
-      "Who Is Paying For MP Materials' Cash Burn?"
+      "MP Materials' Sales Nearly Tripled. Why Is the Stock Still Down 65% From Its High?",
+      "Could MP Materials Actually Climb 96%? Or Is D.A. Davidson Totally Wrong?",
+      "3 Rare Earth Stocks for 2027 as Supply Security Stays in Sharp Focus"
     ],
     "analyst_upgrade": true,
     "earnings_beat": false

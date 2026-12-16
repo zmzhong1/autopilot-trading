@@ -1,26 +1,27 @@
 {
   "snapshot": {
     "ticker": "NEM",
-    "researched_at": "2026-12-02T09:17:58+00:00",
+    "researched_at": "2026-12-16T11:36:15+00:00",
     "name": "Newmont Corporation",
     "industry": "Metals & Mining",
-    "market_cap": 110227.22413176877,
+    "market_cap": 107088.85994533978,
     "metrics": {
-      "P/E": 11.93,
+      "P/E": 11.66,
       "net margin %": 34.73,
       "rev growth %": 23.73,
       "ROE %": 26.45,
       "current ratio": 2.45
     },
     "news": [
-      "What Could Lift Newmont Stock From Here?",
-      "These 5 S&P 500 Stocks Have a History of December Gains",
-      "Goldstorm Metals Intersects High-Grade Gold, Silver and Copper in the Final Four Holes at the Crown Property, on Trend with KSM and Treaty Creek Deposits in British Columbia's Golden Triangle"
+      "Centurion Executes Definitive Agreement to Acquire the Brothers Gold Project, Suriname",
+      "Newmont Is Up 6% in a Year, 23% Off Its August High. Are Precious Metals \u201cthe Opportunity of a Generation\u201d?",
+      "Newmont (NYSE:NEM) Fits a GARP Profile With Reasonable Valuation and Strong Fundamentals"
     ],
     "analyst_upgrade": false,
     "earnings_beat": false
   },
   "flags": [
+    "thesis stale (review due 2026-12-08)",
     "analyst trend not upgrading vs buy-rated thesis"
   ]
 }
