@@ -1,21 +1,21 @@
 {
   "snapshot": {
     "ticker": "NOK",
-    "researched_at": "2026-12-10T01:39:33+00:00",
+    "researched_at": "2026-12-17T11:35:58+00:00",
     "name": "Nokia Oyj",
     "industry": "Communications",
-    "market_cap": 40812.24256,
+    "market_cap": 40065.26324,
     "metrics": {
-      "P/E": 52.39,
+      "P/E": 51.43,
       "net margin %": 3.78,
       "rev growth %": 4.82,
       "ROE %": 3.68,
       "current ratio": 1.46
     },
     "news": [
-      "NVIDIA (NVDA) Lands 6G Digital Twin Deal As Bargain Or Risk Debate Deepens",
-      "European Equities Traded in the US as American Depositary Receipts Edge Higher Wednesday",
-      "AI-Native Connectivity as the Digital Backbone of System Resilience"
+      "How Investors Are Reacting To Nokia (HLSE:NOKIA) BT Network Deal \u10d2\u10d0\u10e4",
+      "RAN Intelligent Controller Application Ecosystem Market Forecast to Grow from $1.02 Billion (2026) to $9.12 Billion by 2031, Profiling Ericsson, Nokia, Samsung Electronics & 16 Other Key Players",
+      "Ciena Soars 12% as Susquehanna Starts Coverage, Calls It One of AI\u2019s \u201cMajor Beneficiaries\u201d"
     ],
     "analyst_upgrade": false,
     "earnings_beat": false

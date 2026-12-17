@@ -1,27 +1,26 @@
 {
   "snapshot": {
     "ticker": "NVDA",
-    "researched_at": "2026-12-10T01:39:35+00:00",
+    "researched_at": "2026-12-17T11:36:00+00:00",
     "name": "NVIDIA Corporation",
     "industry": "Semiconductors",
-    "market_cap": 3200962.015044273,
+    "market_cap": 2958720.0302947,
     "metrics": {
-      "P/E": 13.83,
+      "P/E": 12.65,
       "net margin %": 62.53,
       "rev growth %": 93.33,
       "ROE %": 106.67,
       "current ratio": 4.08
     },
     "news": [
-      "Jensen Huang to be paid $1 a year, Nvidia says in delayed filing",
-      "Nvidia cuts Jensen Huang\u2019s pay to $1 in wake of \u2018spy\u2019 sex scandal",
-      "Broadcom Inc. Q4 2026 Earnings Call: Recap of $AVGO Earnings, Stock Forecast"
+      "Renewed AI optimism boosts stocks; Micron to report - what\u2019s moving markets",
+      "Is a Recession Coming in 2027? 3 Recession-Resistant Consumer Stocks to Own Either Way.",
+      "My Ranking of the \u201cMagnificent Seven\u201d Stocks for 2027: Here\u2019s Where Nvidia Stands."
     ],
     "analyst_upgrade": false,
     "earnings_beat": true
   },
   "flags": [
-    "thesis stale (review due 2026-11-24)",
     "analyst trend not upgrading vs buy-rated thesis"
   ]
 }

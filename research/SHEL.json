@@ -1,21 +1,21 @@
 {
   "snapshot": {
     "ticker": "SHEL",
-    "researched_at": "2026-12-10T01:39:43+00:00",
+    "researched_at": "2026-12-17T11:36:11+00:00",
     "name": "Shell PLC",
     "industry": "Energy",
-    "market_cap": 213603.769262,
+    "market_cap": 197069.381628,
     "metrics": {
-      "P/E": 8.51,
+      "P/E": 7.69,
       "net margin %": 10.18,
       "rev growth %": 19.41,
       "ROE %": 17.99,
       "current ratio": 1.38
     },
     "news": [
-      "How Investors May Respond To Shell (LSE:SHEL) Analyst Upgrade And Dividend Hope",
-      "Sector Update: Energy Stocks Softer Late Afternoon",
-      "Market Chatter: Shell Looking to Sell Majority Stake in Idled Louisiana Refinery"
+      "Shell (SHEL) Loses 7.6% in 4 Weeks, Here's Why a Trend Reversal May be Around the Corner",
+      "Rubber Process Oil Market Forecast to Grow from $3.3 Billion (2026) to $3.94 Billion by 2031, Profiling Sinopec, Exxon Mobil, Shell & 32 Other Key Players",
+      "Is Shell (LSE:SHEL) Cheap After Oil Price Swings And Upgrade Hopes?"
     ],
     "analyst_upgrade": false,
     "earnings_beat": false

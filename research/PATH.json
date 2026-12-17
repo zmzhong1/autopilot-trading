@@ -1,21 +1,21 @@
 {
   "snapshot": {
     "ticker": "PATH",
-    "researched_at": "2026-12-10T01:39:38+00:00",
+    "researched_at": "2026-12-17T11:36:04+00:00",
     "name": "UiPath Inc",
     "industry": "Technology",
-    "market_cap": 5102.114404210629,
+    "market_cap": 4703.878515935841,
     "metrics": {
-      "P/E": 14.1,
+      "P/E": 13.0,
       "net margin %": 21.03,
       "rev growth %": 14.98,
       "ROE %": 18.42,
       "current ratio": 2.39
     },
     "news": [
-      "UiPath, Inc. (PATH) Presents at Barclays 24th Annual Global Technology Conference Transcript",
-      "UiPath: The Buying Opportunity I Have Been Waiting For, Booming Profits Ahead (Upgrade)",
-      "UiPath, Inc. (PATH) Presents at 10th Annual Wells Fargo TMT Summit Transcript"
+      "AI-Powered Software Testing Tool Market Forecast to Grow from $3.73 Billion (2026) to $4.99 Billion by 2030, Profiling Tricentis, UiPath, SmartBear & 19 Other Key Players",
+      "Can PATH Stock Bounce 30% After This Drop?",
+      "Datadog vs. UiPath: Which Stock Is a Better Buy for 2027?"
     ],
     "analyst_upgrade": false,
     "earnings_beat": true
