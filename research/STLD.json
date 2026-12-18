@@ -1,21 +1,21 @@
 {
   "snapshot": {
     "ticker": "STLD",
-    "researched_at": "2026-12-11T04:36:13+00:00",
+    "researched_at": "2026-12-18T11:35:23+00:00",
     "name": "Steel Dynamics Inc",
     "industry": "Metals & Mining",
-    "market_cap": 30283.79069468295,
+    "market_cap": 29127.563139907506,
     "metrics": {
-      "P/E": 15.96,
+      "P/E": 14.72,
       "net margin %": 8.82,
       "rev growth %": 26.0,
       "ROE %": 20.97,
       "current ratio": 3.14
     },
     "news": [
-      "Is NUE Stock a Screaming Buy After the 63% YTD Price Rally?",
-      "Steel Dynamics (NASDAQ:STLD): A GARP Candidate With Strong Growth and Reasonable Valuation",
-      "Steel Dynamics (STLD) Stock Dips While Market Gains: Key Facts"
+      "Steel Dynamics (STLD) Stock Could Be Undervalued On Its 258% Run",
+      "Steel Prices Are Rising. Steel Dynamics\u2019 Stock Is Falling.",
+      "Steel Dynamics faces aluminum headwinds as steel margins improve"
     ],
     "analyst_upgrade": false,
     "earnings_beat": false

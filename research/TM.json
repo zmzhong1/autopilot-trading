@@ -1,21 +1,21 @@
 {
   "snapshot": {
     "ticker": "TM",
-    "researched_at": "2026-12-11T04:36:17+00:00",
+    "researched_at": "2026-12-18T11:35:27+00:00",
     "name": "Toyota Motor Corp",
     "industry": "Automobiles",
-    "market_cap": 39883296.859375,
+    "market_cap": 39303046.994141,
     "metrics": {
-      "P/E": 9.25,
+      "P/E": 9.12,
       "net margin %": 8.13,
       "rev growth %": 7.35,
       "ROE %": 11.22,
       "current ratio": 1.19
     },
     "news": [
-      "Micware Launches Driving Assessment App for Businesses in Partnership with GeoTechnologies",
-      "Bernstein Calls a Memory Peak. Toyota Says \u201cPeople Are Making Heroic Efforts\u201d for Chips. Good News for Micron",
-      "House passes a bill to ban Chinese cars until at least 2042"
+      "Is Uber The Taxi Now?",
+      "Toyota recalls 122,000 vehicles as owners await an engine fix",
+      "Cathie Wood, Brad Gerstner and 6 Other Big Funds Bought Tesla. It\u2019s 27% Below Its High. Bargain or Trap?"
     ],
     "analyst_upgrade": true,
     "earnings_beat": false

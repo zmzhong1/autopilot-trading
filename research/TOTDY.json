@@ -1,12 +1,12 @@
 {
   "snapshot": {
     "ticker": "TOTDY",
-    "researched_at": "2026-12-11T04:36:20+00:00",
+    "researched_at": "2026-12-18T11:35:29+00:00",
     "name": "TOTO Ltd",
     "industry": "Building",
-    "market_cap": 848509.426575,
+    "market_cap": 822768.129364,
     "metrics": {
-      "P/E": 16.08,
+      "P/E": 15.59,
       "net margin %": 7.01,
       "rev growth %": 4.83,
       "ROE %": 9.99,

@@ -1,10 +1,10 @@
 {
   "snapshot": {
     "ticker": "SNOW",
-    "researched_at": "2026-12-11T04:36:08+00:00",
+    "researched_at": "2026-12-18T11:35:20+00:00",
     "name": "Snowflake Inc.",
     "industry": "Technology",
-    "market_cap": 99518.71808508658,
+    "market_cap": 101534.81215584037,
     "metrics": {
       "net margin %": -17.22,
       "rev growth %": 35.8,
@@ -12,9 +12,9 @@
       "current ratio": 1.41
     },
     "news": [
-      "Snowflake\u2019s CEO on Snowpark: \u201cIt Didn\u2019t Go Well.\u201d Rare Candor, and a Lesson for Its AI Push",
-      "Figma vs. Snowflake: Which Stock Is a Better Buy for 2027?",
-      "\u201cIf There\u2019s an AI Bust, Snowflake Is Going to Come Out Way Stronger\u201d, Says Snowflake\u2019s CEO"
+      "Snowflake Could Win Twice As AI Gets Cheaper",
+      "Palantir's Real Test Isn't The Next Deal, It's The First Renewal",
+      "From AI Ambition to Earnings Acceleration: Is Wall Street Underpricing Jabil?"
     ],
     "analyst_upgrade": false,
     "earnings_beat": false

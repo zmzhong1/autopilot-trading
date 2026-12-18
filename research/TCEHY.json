@@ -1,21 +1,21 @@
 {
   "snapshot": {
     "ticker": "TCEHY",
-    "researched_at": "2026-12-11T04:36:15+00:00",
+    "researched_at": "2026-12-18T11:35:25+00:00",
     "name": "Tencent Holdings Ltd",
     "industry": "Media",
-    "market_cap": 3131117.716698,
+    "market_cap": 3084276.951271,
     "metrics": {
-      "P/E": 11.3,
+      "P/E": 11.19,
       "net margin %": 29.39,
       "rev growth %": 10.02,
       "ROE %": 20.52,
       "current ratio": 1.29
     },
     "news": [
-      "Tencent Goes Deeper Into Ubisoft as the Turnaround Gets More Expensive",
-      "A $488 Million Reason Why Ubisoft Stock Is Soaring Today",
-      "Alibaba Is Down 44% This Year. Wu Now Sees Positive Cash Flow in \u201cthe Second Half of 2028\u201d"
+      "Washington Is Restricting China's Access To Nvidia Chips. Alibaba And Tencent Are Eyeing US Data Centers Instead.",
+      "Lutnick Swore He Never Knew Trump Was Trading Nvidia Stock as Commerce Cleared Its China Chip Sales",
+      "Market Chatter: Alibaba, ByteDance, Tencent Seek to Cut Memory Chip Orders From Samsung, SK Hynix"
     ],
     "analyst_upgrade": true,
     "earnings_beat": false

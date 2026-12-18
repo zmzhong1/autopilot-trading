@@ -1,21 +1,21 @@
 {
   "snapshot": {
     "ticker": "TSLA",
-    "researched_at": "2026-12-11T04:36:22+00:00",
+    "researched_at": "2026-12-18T11:35:30+00:00",
     "name": "Tesla Inc",
     "industry": "Automobiles",
-    "market_cap": 1375045.9018799516,
+    "market_cap": 1486355.602057307,
     "metrics": {
-      "P/E": 428.44,
+      "P/E": 446.29,
       "net margin %": 3.11,
       "rev growth %": 8.3,
       "ROE %": 3.76,
       "current ratio": 1.74
     },
     "news": [
-      "As the Tesla-SpaceX Merger Talks End, Only One of the Stocks Is a Buy",
-      "Tesla Stock Dropped After the SpaceX Merger Was Called Off. It's Still Overvalued.",
-      "What Makes Tesla (TSLA) a Compelling \u201cTrillion Dollar\u201d Company as we Enter 2027?"
+      "Tesla's Robotaxi Fleet Just Passed 1,500 Cars. Here's How Many It Needs to Justify the Stock Price.",
+      "Tesla and SpaceX Aren't Merging. What Does That Mean for Investors?",
+      "Is Uber The Taxi Now?"
     ],
     "analyst_upgrade": true,
     "earnings_beat": false

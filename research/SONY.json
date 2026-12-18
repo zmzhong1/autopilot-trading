@@ -1,10 +1,10 @@
 {
   "snapshot": {
     "ticker": "SONY",
-    "researched_at": "2026-12-11T04:36:10+00:00",
+    "researched_at": "2026-12-18T11:35:22+00:00",
     "name": "Sony Group Corp",
     "industry": "Consumer products",
-    "market_cap": 24887241.503906,
+    "market_cap": 23820645.439453,
     "metrics": {
       "net margin %": -1.03,
       "rev growth %": 8.0,
@@ -12,9 +12,9 @@
       "current ratio": 1.25
     },
     "news": [
-      "GTA VI Online & PS Plus Pricing Power Sony Group Corporation\u2019s (SONY) Outperformance",
-      "Bull of the Day: Take-Two Interactive (TTWO)",
-      "Automotive Optoelectronics Market Forecast to Grow from $7.37 Billion (2026) to $10.64 Billion by 2030, Profiling Samsung Electronics, Sony, Valeo, Infineon & 16 Other Key Players"
+      "Here's who gets paid when Avengers: Doomsday hits theaters",
+      "Sony (SONY) Stock Declines While Market Improves: Some Information for Investors",
+      "Ranjay Gulati: I studied three global recessions and only 9% of companies came out ahead. Here\u2019s why"
     ],
     "analyst_upgrade": false,
     "earnings_beat": false
